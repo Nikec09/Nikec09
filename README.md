@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**Nikec09/Nikec09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Živjo, sem Nik Kodelja!
 
-Here are some ideas to get you started:
+## 💻 Nekaj o meni
+- 🎓 Dijak programa tehnik računalništva
+- 🌍 Slovenija
+- 💻 Učim se Javo, HTML in CSS
+- 🚀 Zanimam se za programiranje in tehnologijo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Moje znanje
+- Java
+- HTML
+- CSS
+
+## ⚽ Zanimivost o meni
+Treniram nogomet.
+
+## 🎯 Moji cilji
+- Izboljšati znanje programiranja.
+- Naučiti se novih programskih jezikov.
+- Izdelati svoje prve projekte.
+
+---
+**Hvala za obisk mojega profila!** 😊
